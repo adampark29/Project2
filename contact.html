@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Explore the World</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="brand" href="index.html">✈ Explore the World</a>
+        <div class="desktop-nav">
+          <a href="index.html">Home</a>
+          <a href="detail.html">Details</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+        </div>
+        <div class="nav-tools">
+          <button type="button" id="theme-toggle" class="btn btn-outline theme-primary" aria-pressed="false">Dark mode</button>
+          <span class="saved" aria-live="polite">Saved: <span id="saved-count">0</span></span>
+          <button type="button" id="menu-open" class="btn btn-outline theme-primary mobile-menu" aria-controls="menu-dialog" aria-expanded="false">Menu</button>
+        </div>
+      </nav>
+    </header>
+    <dialog id="menu-dialog" class="dialog drawer" aria-label="Navigation menu">
+      <button id="menu-close" class="btn btn-outline theme-primary" type="button">Close menu</button>
+      <nav class="drawer-links" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="detail.html">Details</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </dialog>
+    <main id="main" class="container">
+      <section class="page-heading">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h1>Contact us</h1>
+        <p class="intro">Have a question about a destination? Send us a message.</p>
+      </section>
+      <form id="contact-form" class="card contact-form">
+        <div class="row g-3">
+          <div class="md:col-6">
+            <label for="first-name">First name</label>
+            <input class="form-control" id="first-name" name="first-name" required autocomplete="given-name">
+          </div>
+          <div class="md:col-6">
+            <label for="last-name">Last name</label>
+            <input class="form-control" id="last-name" name="last-name" required autocomplete="family-name">
+          </div>
+        </div>
+        <label for="email">Email</label>
+        <input class="form-control" id="email" name="email" type="email" required autocomplete="email">
+        <label for="topic">Topic</label>
+        <select class="form-select" id="topic" name="topic" required><option value="">Choose a topic</option>
+        <option>Destination question</option>
+        <option>Travel suggestion</option>
+        <option>Website feedback</option></select>
+        <label for="message">Message</label>
+        <textarea class="form-control" id="message" name="message" rows="5" maxlength="500" required aria-describedby="character-count"></textarea>
+        <p id="character-count" aria-live="polite">0 / 500 characters</p>
+        <label class="consent">
+        <input type="checkbox" name="consent" required>
+        I agree to submit this demonstration form.</label>
+        <button class="btn btn-solid theme-primary" type="submit">Send</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </main>
+    <footer>
+      <div class="container footer-flex">
+        <span>© 2026 Explore the World</span>
+        <a href="contact.html">Contact us</a>
+      </div>
+    </footer>
+  </body>
+</html>
