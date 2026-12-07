@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Details | Explore the World</title>
-    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
-    <script defer src="js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.min.js"></script>
     <script defer src="js/data.js"></script>
     <script defer src="js/main.js"></script>
   </head>
@@ -21,14 +21,14 @@
           <a href="contact.html">Contact</a>
         </div>
         <div class="nav-tools">
-          <button type="button" id="theme-toggle" class="btn btn-outline theme-primary" aria-pressed="false">Dark mode</button>
+          <button type="button" id="theme-toggle" class="btn-outline theme-primary" aria-pressed="false">Dark mode</button>
           <span class="saved" aria-live="polite">Saved: <span id="saved-count">0</span></span>
-          <button type="button" id="menu-open" class="btn btn-outline theme-primary mobile-menu" aria-controls="menu-dialog" aria-expanded="false">Menu</button>
+          <button type="button" id="menu-open" class="btn-outline theme-primary mobile-menu" aria-controls="menu-dialog" aria-expanded="false">Menu</button>
         </div>
       </nav>
     </header>
-    <dialog id="menu-dialog" class="dialog drawer" aria-label="Navigation menu">
-      <button id="menu-close" class="btn btn-outline theme-primary" type="button">Close menu</button>
+    <dialog id="menu-dialog" class="drawer drawer-end" aria-label="Navigation menu">
+      <button id="menu-close" class="btn-outline theme-primary" type="button">Close menu</button>
       <nav class="drawer-links" aria-label="Mobile navigation">
         <a href="index.html">Home</a>
         <a href="detail.html" aria-current="page">Details</a>
@@ -42,21 +42,25 @@
         <p id="detail-lead" class="intro"></p>
       </section>
       <div class="row g-3">
-        <article class="md:col-8">
-          <img id="detail-image" class="detail-image" src="images/tokyo.webp" alt="Tokyo Tower">
+        <article class="col-12 md:col-8">
+          <img id="detail-image" class="detail-image" src="images/tokyo.jpg" alt="Tokyo Tower">
           <h2>Overview</h2>
           <p id="overview"></p>
           <p id="extra" hidden></p>
-          <button id="read-more" type="button" class="btn btn-outline theme-primary" aria-expanded="false" aria-controls="extra">Read more</button>
+          <button id="read-more" type="button" class="btn-outline theme-primary" aria-expanded="false" aria-controls="extra">Read more</button>
           <h2>Frequently asked questions</h2>
           <div class="accordion">
-            <details>
-              <summary>What can I see?</summary>
-              <p id="faq-attraction"></p>
+            <details class="accordion-item" name="destination-faq">
+              <summary class="accordion-header">What can I see?</summary>
+              <div class="accordion-body">
+                <p id="faq-attraction"></p>
+              </div>
             </details>
-            <details>
-              <summary>How can I plan my visit?</summary>
-              <p>Check local transport, opening hours and travel requirements before your trip.</p>
+            <details class="accordion-item" name="destination-faq">
+              <summary class="accordion-header">How can I plan my visit?</summary>
+              <div class="accordion-body">
+                <p>Check local transport, opening hours and travel requirements before your trip.</p>
+              </div>
             </details>
           </div>
           <h2>Key points</h2>
@@ -65,7 +69,7 @@
             <li>Try local food and learn about local culture.</li>
           </ul>
         </article>
-        <aside class="md:col-4">
+        <aside class="col-12 md:col-4">
           <div class="card sidebar">
             <h2>At a glance</h2>
             <dl>
@@ -84,7 +88,7 @@
                 <strong>08</strong><span>Destinations</span>
               </div>
             </div>
-            <a href="index.html" class="btn btn-solid theme-primary">Back to destinations</a>
+            <a href="index.html" class="btn-solid theme-primary">Back to destinations</a>
           </div>
         </aside>
       </div>

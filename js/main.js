@@ -1,4 +1,3 @@
-
 function readStored(key, fallback) {
   try {
     return JSON.parse(localStorage.getItem(key)) ?? fallback;
@@ -11,7 +10,7 @@ function store(key, value) {
   try {
     localStorage.setItem(key, JSON.stringify(value));
   } catch {
-
+    // Storage is optional.
   }
 }
 const saved = new Set(readStored('travel-saved', []));
@@ -45,7 +44,7 @@ function renderCards() {
   if (!list) return;
   destinations.forEach(item => {
     const column = document.createElement('div');
-    column.className = 'md:col-6 lg:col-3';
+    column.className = 'col-12 md:col-6 lg:col-3';
     column.innerHTML = `
       <article class="card destination-card">
         <img class="card-image" src="${item.image}" alt="${item.alt}">
@@ -54,8 +53,8 @@ function renderCards() {
           <h3>${item.title}</h3>
           <p>${item.description}</p>
           <div class="card-actions">
-            <a class="btn btn-solid theme-primary" href="detail.html?id=${item.id}" aria-label="Details about ${item.title}">Details</a>
-            <button type="button" class="btn btn-outline theme-primary" data-save="${item.id}" aria-label="Save or remove ${item.title}" aria-pressed="false">Save</button>
+            <a class="btn-solid theme-primary" href="detail.html?id=${item.id}" aria-label="Details about ${item.title}">Details</a>
+            <button type="button" class="btn-outline theme-primary" data-save="${item.id}" aria-label="Save or remove ${item.title}" aria-pressed="false">Save</button>
           </div>
         </div>
       </article>

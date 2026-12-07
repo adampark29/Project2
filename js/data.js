@@ -4,7 +4,7 @@ const destinations = [
     "title": "Tokyo",
     "category": "City",
     "description": "A lively city with famous landmarks, shopping streets and traditional temples.",
-    "image": "images/tokyo.webp",
+    "image": "images/tokyo.jpg",
     "country": "Japan",
     "attraction": "Tokyo Tower",
     "alt": "Tokyo Tower rising above trees and stone monuments"
@@ -14,7 +14,7 @@ const destinations = [
     "title": "Seoul",
     "category": "Culture",
     "description": "Discover Korean food, historic palaces and the bright lights of the city.",
-    "image": "images/seoul.webp",
+    "image": "images/seoul.jpg",
     "country": "South Korea",
     "attraction": "Han River",
     "alt": "Seoul skyline at night across the Han River"
@@ -24,7 +24,7 @@ const destinations = [
     "title": "Busan",
     "category": "Beach",
     "description": "Enjoy coastal views, beaches and fresh seafood in this port city.",
-    "image": "images/busan.webp",
+    "image": "images/busan.jpg",
     "country": "South Korea",
     "attraction": "Gwangan Bridge",
     "alt": "Sun rising over the sea and Gwangan Bridge"
@@ -34,7 +34,7 @@ const destinations = [
     "title": "Toronto",
     "category": "City",
     "description": "Explore diverse neighbourhoods, waterfront paths and an iconic skyline.",
-    "image": "images/toronto.webp",
+    "image": "images/toronto.jpg",
     "country": "Canada",
     "attraction": "CN Tower",
     "alt": "Toronto skyline viewed from across the water"
@@ -44,7 +44,7 @@ const destinations = [
     "title": "Barcelona",
     "category": "Culture",
     "description": "Discover colourful architecture, local markets and Mediterranean beaches.",
-    "image": "images/barcelona.webp",
+    "image": "images/barcelona.jpg",
     "country": "Spain",
     "attraction": "Sagrada Família",
     "alt": "Detailed stone facade of the Sagrada Família"
@@ -54,7 +54,7 @@ const destinations = [
     "title": "Abu Dhabi",
     "category": "Culture",
     "description": "Explore architectural landmarks, museums and waterfront scenery.",
-    "image": "images/abudhabi.webp",
+    "image": "images/abudhabi.jpg",
     "country": "United Arab Emirates",
     "attraction": "Sheikh Zayed Grand Mosque",
     "alt": "Sand-coloured buildings and palm trees beside a canal"
@@ -64,7 +64,7 @@ const destinations = [
     "title": "Guangzhou",
     "category": "City",
     "description": "Experience Cantonese cuisine, riverside walks and modern architecture.",
-    "image": "images/guangzhou.webp",
+    "image": "images/guangzhou.jpg",
     "country": "China",
     "attraction": "Canton Tower",
     "alt": "Canton Tower illuminated at night"
@@ -74,7 +74,7 @@ const destinations = [
     "title": "Hong Kong",
     "category": "City",
     "description": "Explore busy streets, harbour views and a vibrant food scene.",
-    "image": "images/hongkong.webp",
+    "image": "images/hongkong.jpg",
     "country": "Hong Kong SAR, China",
     "attraction": "Victoria Harbour",
     "alt": "Busy Hong Kong street with cars and illuminated signs"
