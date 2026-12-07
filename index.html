@@ -1,65 +1,64 @@
 <!DOCTYPE html>
 <html lang="en" data-bs-theme="light">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Home | Explore the World</title>
-        <link rel="stylesheet" href="css/bootstrap.min.css">
-        <link rel="stylesheet" href="css/style.css">
-        <script defer src="js/bootstrap.bundle.min.js"></script>
-        <script defer src="js/data.js"></script>
-        <script defer src="js/main.js"></script>
-    </head>
-    <body>
-        <a class="skip" href="#main">Skip to content</a>
-        <header>
-            <nav class="navbar container" aria-label="Main navigation">
-                <a class="brand" href="index.html">✈ Explore the World</a>
-                <div class="desktop-nav">
-                    <a href="index.html" aria-current="page">Home</a>
-                    <a href="detail.html">Details</a>
-                    <a href="contact.html">Contact</a>
-                </div>
-                <div class="nav-tools">
-                    <button type="button" id="theme-toggle" class="btn btn-outline theme-primary" aria-pressed="false">Dark mode</button>
-                    <span class="saved" aria-live="polite">Saved: <span id="saved-count">0</span></span>
-                    <button type="button" id="menu-open" class="btn btn-outline theme-primary mobile-menu" aria-controls="menu-dialog" aria-expanded="false">Menu</button>
-                </div>
-            </nav>
-        </header>
-        <dialog id="menu-dialog" class="dialog drawer" aria-label="Navigation menu">
-            <button id="menu-close" class="btn btn-outline theme-primary" type("button")>Close menu</button>
-            <nav class("drawer-links", aria-label("Mobile navigation")):
-                <a href("index.html", aria-current("page"))>Home</a>
-                <a href("detail.html")>Details</a>
-                <a href("contact.html")>Contact</a>
-            </nav>
-        </dialog>
-        <main id("main", "container"):
-            <section class("hero", "row", "align-items-center"):
-                <div class("md:col-6", "hero-copy"):
-                    <p class("eyebrow")>DISCOVER • EXPLORE • SAVE</p>
-                    <h1>Your next adventure starts here.</h1>
-                    <p>Discover beautiful cities, explore different cultures and save your favourite destinations.</p>
-                    <a class("btn", "btn-solid", "theme-primary") href("#destinations")>Explore destinations</a>
-                </div)
-                <div class("md:col-6"):
-                    <img class("hero-image") src("images/hero.webp") alt("Airplane wing above a city and clouds")>)
-                </div)
-            </section)
-            <section id("destinations"):
-                <h2>Popular destinations</h2)
-                <p class("intro")>Eight cities. Endless possibilities.</p)
-                <div id("destination-list", "class: row g-3")></div)
-            </section)
-        </main)
-
-        <<footer):
-            <<div class["container footer-flex"]:
-                <<span>© 2026 Explore the World</span)
-                <<a href["contact.html"]>Contact us</a)
-            </div)
-        </footer)
-
-    </body)
-</html)
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | Explore the World</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="brand" href="index.html">✈ Explore the World</a>
+        <div class="desktop-nav">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="detail.html">Details</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="nav-tools">
+          <button type="button" id="theme-toggle" class="btn btn-outline theme-primary" aria-pressed="false">Dark mode</button>
+          <span class="saved" aria-live="polite">Saved: <span id="saved-count">0</span></span>
+          <button type="button" id="menu-open" class="btn btn-outline theme-primary mobile-menu" aria-controls="menu-dialog" aria-expanded="false">Menu</button>
+        </div>
+      </nav>
+    </header>
+    <dialog id="menu-dialog" class="dialog drawer" aria-label="Navigation menu">
+      <button id="menu-close" class="btn btn-outline theme-primary" type="button">Close menu</button>
+      <nav class="drawer-links" aria-label="Mobile navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="detail.html">Details</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </dialog>
+    <main id="main" class="container">
+      <section class="hero row align-items-center">
+        <div class="md:col-6 hero-copy">
+          <p class="eyebrow">DISCOVER • EXPLORE • SAVE</p>
+          <h1>Your next adventure starts here.</h1>
+          <p>Discover beautiful cities, explore different cultures and save your favourite destinations.</p>
+          <a class="btn btn-solid theme-primary" href="#destinations">Explore destinations</a>
+        </div>
+        <div class="md:col-6">
+          <img class="hero-image" src="images/hero.webp" alt="Airplane wing above a city and clouds">
+        </div>
+      </section>
+      <section id="destinations">
+        <h2>Popular destinations</h2>
+        <p class="intro">Eight cities. Endless possibilities.</p>
+        <div id="destination-list" class="row g-3">
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-flex">
+        <span>© 2026 Explore the World</span>
+        <a href="contact.html">Contact us</a>
+      </div>
+    </footer>
+  </body>
+</html>
