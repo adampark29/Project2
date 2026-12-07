@@ -10,7 +10,7 @@ function store(key, value) {
   try {
     localStorage.setItem(key, JSON.stringify(value));
   } catch {
-    // Storage is optional.
+
   }
 }
 const saved = new Set(readStored('travel-saved', []));
